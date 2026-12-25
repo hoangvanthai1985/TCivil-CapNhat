@@ -6,4 +6,4 @@ Nơi đặt bộ cài và thông tin phiên bản của TCivil, phần mềm thi
 
 ## Tải bộ cài
 
-[TCivil 0.118.0](https://raw.githubusercontent.com/hoangvanthai1985/TCivil-CapNhat/ban-0.118.0/TCivil-CaiDat-0.118.0.exe), cho AutoCAD 2021 đến 2027 bản đầy đủ trên Windows 64-bit. Lưu bản vẽ và đóng AutoCAD trước khi cài.
+[TCivil 0.118.2](https://raw.githubusercontent.com/hoangvanthai1985/TCivil-CapNhat/ban-0.118.2/TCivil-CaiDat-0.118.2.exe), cho AutoCAD 2021 đến 2027 bản đầy đủ trên Windows 64-bit. Lưu bản vẽ và đóng AutoCAD trước khi cài.
