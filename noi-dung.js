@@ -50,33 +50,33 @@ const LOAT_VIDEO = [
     { so: "5.2", ten: "Thiết kế đường đỏ", dai: 36, giay: 36, yt: "mf3_SyJ3J8s" },
     { so: "5.3", ten: "So sánh phương án", dai: 37, giay: 75, yt: "mf3_SyJ3J8s" } ] },
   { ten: "Trắc ngang", bai: [
-    { so: "6.1", ten: "Vẽ trắc ngang", dai: 34, giay: 0 },
-    { so: "6.2", ten: "Thiết kế mặt cắt, khuôn", dai: 39, giay: 36 },
-    { so: "6.3", ten: "Địa vật trên trắc ngang", dai: 31, giay: 78 },
-    { so: "6.4", ten: "Tường chắn, gia cố mái", dai: 37, giay: 112 },
-    { so: "6.5", ten: "Tính lún nền đắp", dai: 37, giay: 152 } ] },
+    { so: "6.1", ten: "Vẽ trắc ngang", dai: 34, giay: 0, yt: "y8P3etJfWso" },
+    { so: "6.2", ten: "Thiết kế mặt cắt, khuôn", dai: 39, giay: 36, yt: "y8P3etJfWso" },
+    { so: "6.3", ten: "Địa vật trên trắc ngang", dai: 31, giay: 78, yt: "y8P3etJfWso" },
+    { so: "6.4", ten: "Tường chắn, gia cố mái", dai: 37, giay: 112, yt: "y8P3etJfWso" },
+    { so: "6.5", ten: "Tính lún nền đắp", dai: 37, giay: 152, yt: "y8P3etJfWso" } ] },
   { ten: "Khối lượng và in ấn", bai: [
-    { so: "7.1", ten: "Tính diện tích đào đắp", dai: 33, giay: 0 },
-    { so: "7.2", ten: "Bảng khối lượng", dai: 30, giay: 35 },
-    { so: "7.3", ten: "Điều phối đất", dai: 28, giay: 68 },
-    { so: "7.4", ten: "Bảng tiên lượng", dai: 27, giay: 99 },
-    { so: "7.5", ten: "Chia tờ, in PDF", dai: 37, giay: 129 } ] },
+    { so: "7.1", ten: "Tính diện tích đào đắp", dai: 33, giay: 0, yt: "sLJ8faK4j7A" },
+    { so: "7.2", ten: "Bảng khối lượng", dai: 30, giay: 35, yt: "sLJ8faK4j7A" },
+    { so: "7.3", ten: "Điều phối đất", dai: 28, giay: 68, yt: "sLJ8faK4j7A" },
+    { so: "7.4", ten: "Bảng tiên lượng", dai: 27, giay: 99, yt: "sLJ8faK4j7A" },
+    { so: "7.5", ten: "Chia tờ, in PDF", dai: 37, giay: 129, yt: "sLJ8faK4j7A" } ] },
   { ten: "Nút giao", bai: [
-    { so: "8.1", ten: "Tạo nút giao", dai: 38, giay: 0 },
-    { so: "8.2", ten: "Vuốt nối đường nhánh", dai: 33, giay: 40 },
-    { so: "8.3", ten: "Kiểm tra vệt xe", dai: 32, giay: 76 } ] },
+    { so: "8.1", ten: "Tạo nút giao", dai: 38, giay: 0, yt: "Y6QLjA2ZLbA" },
+    { so: "8.2", ten: "Vuốt nối đường nhánh", dai: 33, giay: 40, yt: "Y6QLjA2ZLbA" },
+    { so: "8.3", ten: "Kiểm tra vệt xe", dai: 32, giay: 76, yt: "Y6QLjA2ZLbA" } ] },
   { ten: "Thoát nước", bai: [
     { so: "9.1", ten: "Tạo mạng thoát nước", dai: 34, giay: 0 },
     { so: "9.2", ten: "Tính thủy lực", dai: 34, giay: 36 },
     { so: "9.3", ten: "Cao độ, trắc dọc cống", dai: 36, giay: 73 },
     { so: "9.4", ten: "Cống ngang, rãnh dọc", dai: 40, giay: 112 } ] },
   { ten: "An toàn giao thông", bai: [
-    { so: "10.1", ten: "Vẽ vạch sơn", dai: 37, giay: 0 },
-    { so: "10.2", ten: "Biển báo và phòng hộ", dai: 45, giay: 40 } ] },
+    { so: "10.1", ten: "Vẽ vạch sơn", dai: 37, giay: 0, yt: "kLKcSI6kwdQ" },
+    { so: "10.2", ten: "Biển báo và phòng hộ", dai: 45, giay: 40, yt: "kLKcSI6kwdQ" } ] },
   { ten: "Vệ tinh, 3D và AI", bai: [
-    { so: "11.1", ten: "Chèn ảnh vệ tinh", dai: 31, giay: 0 },
-    { so: "11.2", ten: "Xem mô hình 3D", dai: 39, giay: 34 },
-    { so: "11.3", ten: "Hỏi trợ lý AI", dai: 43, giay: 76 } ] }
+    { so: "11.1", ten: "Chèn ảnh vệ tinh", dai: 31, giay: 0, yt: "VeBWjYP5UAY" },
+    { so: "11.2", ten: "Xem mô hình 3D", dai: 39, giay: 34, yt: "VeBWjYP5UAY" },
+    { so: "11.3", ten: "Hỏi trợ lý AI", dai: 43, giay: 76, yt: "VeBWjYP5UAY" } ] }
 ];
 
 // ma: dùng làm địa chỉ, ví dụ .../#san-nen. Phần mềm trỏ tới các địa chỉ này nên đừng đổi.
