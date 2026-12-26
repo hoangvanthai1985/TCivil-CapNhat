@@ -54,7 +54,7 @@ function chieu(so) {
   let v;
   if (b.yt) {
     v = document.createElement("iframe");
-    v.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.yt)}?autoplay=1&rel=0&start=${b.giay || 0}`;
+    v.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.yt)}?autoplay=1&rel=0&start=${b.giay || 0}&end=${(b.giay || 0) + b.dai + 1}`;
     v.allow = "autoplay; fullscreen; encrypted-media";
     v.allowFullscreen = true;
     v.title = b.ten;
@@ -64,6 +64,8 @@ function chieu(so) {
     v.poster = `poster/${b.so}.jpg`;
     v.controls = v.playsInline = true;
   }
+  $("tren-yt").hidden = !b.yt;
+  if (b.yt) $("tren-yt").href = `https://www.youtube.com/watch?v=${encodeURIComponent(b.yt)}&t=${b.giay || 0}s`;
   $("man").replaceChildren(v);
   if (!$("chieu").open) $("chieu").showModal();
   if (v.play) v.play().catch(() => {});

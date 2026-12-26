@@ -21,29 +21,29 @@ const PHAT_HANH = {            // Dùng khi không đọc được tệp phát h
 
 const LOAT_VIDEO = [
   { ten: "Bắt đầu", bai: [
-    { so: "2.0", ten: "Giới thiệu TCivil", dai: 47 },
-    { so: "2.1", ten: "Cài đặt và cập nhật", dai: 38 },
-    { so: "2.2", ten: "Làm quen bảng bên trái", dai: 37 } ] },
+    { so: "2.0", ten: "Giới thiệu TCivil", dai: 47, yt: "2p-MsTA9ZFI", giay: 0 },
+    { so: "2.1", ten: "Cài đặt và cập nhật", dai: 38, yt: "2p-MsTA9ZFI", giay: 49 },
+    { so: "2.2", ten: "Làm quen bảng bên trái", dai: 37, yt: "2p-MsTA9ZFI", giay: 90 } ] },
   { ten: "Khảo sát", bai: [
-    { so: "1.1", ten: "Dựng mô hình địa hình", dai: 30 },
-    { so: "3.1", ten: "Vẽ đường đồng mức", dai: 32 },
-    { so: "3.2", ten: "Khai báo địa chất", dai: 31 },
-    { so: "3.3", ten: "Bình sai lưới đường chuyền", dai: 36 },
-    { so: "3.4", ten: "So sánh hoàn công", dai: 31 } ] },
+    { so: "1.1", ten: "Dựng mô hình địa hình", dai: 30, yt: "2HQZBDjajcY", giay: 33 },
+    { so: "3.1", ten: "Vẽ đường đồng mức", dai: 32, yt: "GLXi2tkdtKs", giay: 0 },
+    { so: "3.2", ten: "Khai báo địa chất", dai: 31, yt: "GLXi2tkdtKs", giay: 34 },
+    { so: "3.3", ten: "Bình sai lưới đường chuyền", dai: 36, yt: "GLXi2tkdtKs", giay: 68 },
+    { so: "3.4", ten: "So sánh hoàn công", dai: 31, yt: "GLXi2tkdtKs", giay: 107 } ] },
   { ten: "Tuyến và cọc", bai: [
-    { so: "4.1", ten: "Tạo tuyến", dai: 38 },
-    { so: "4.2", ten: "Đường cong và siêu cao", dai: 34 },
-    { so: "4.3", ten: "Kiểm tra tuyến", dai: 34 },
-    { so: "4.4", ten: "Phát sinh cọc", dai: 39 },
-    { so: "4.5", ten: "Cao độ và nhóm cọc", dai: 38 } ] },
+    { so: "4.1", ten: "Tạo tuyến", dai: 38, yt: "eeu_R-yGMqk", giay: 0 },
+    { so: "4.2", ten: "Đường cong và siêu cao", dai: 34, yt: "eeu_R-yGMqk", giay: 41 },
+    { so: "4.3", ten: "Kiểm tra tuyến", dai: 34, yt: "eeu_R-yGMqk", giay: 78 },
+    { so: "4.4", ten: "Phát sinh cọc", dai: 39, yt: "eeu_R-yGMqk", giay: 115 },
+    { so: "4.5", ten: "Cao độ và nhóm cọc", dai: 38, yt: "eeu_R-yGMqk", giay: 157 } ] },
   { ten: "San nền", bai: [
-    { so: "1.0", ten: "San nền trong 30 giây", dai: 30 },
-    { so: "1.2", ten: "Tạo lưới san nền", dai: 32 },
-    { so: "1.3", ten: "Tính đào đắp", dai: 28 },
-    { so: "1.4", ten: "Cân bằng đào đắp", dai: 28 },
-    { so: "1.5", ten: "Taluy quanh lô", dai: 34 },
-    { so: "1.6", ten: "Bảng và mặt cắt", dai: 37 },
-    { so: "1.7", ten: "Sửa lưới, chừa ao", dai: 31 } ] }
+    { so: "1.0", ten: "San nền trong 30 giây", dai: 30, yt: "2HQZBDjajcY", giay: 0 },
+    { so: "1.2", ten: "Tạo lưới san nền", dai: 32, yt: "2HQZBDjajcY", giay: 65 },
+    { so: "1.3", ten: "Tính đào đắp", dai: 28, yt: "2HQZBDjajcY", giay: 100 },
+    { so: "1.4", ten: "Cân bằng đào đắp", dai: 28, yt: "2HQZBDjajcY", giay: 130 },
+    { so: "1.5", ten: "Taluy quanh lô", dai: 34, yt: "2HQZBDjajcY", giay: 161 },
+    { so: "1.6", ten: "Bảng và mặt cắt", dai: 37, yt: "2HQZBDjajcY", giay: 198 },
+    { so: "1.7", ten: "Sửa lưới, chừa ao", dai: 31, yt: "2HQZBDjajcY", giay: 238 } ] }
 ];
 
 // ma: dùng làm địa chỉ, ví dụ .../#san-nen. Phần mềm trỏ tới các địa chỉ này nên đừng đổi.
