@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>TCivil</title>
+<meta name="claude:search" content="Trang giới thiệu TCivil, phần mềm thiết kế đường và hạ tầng chạy trong AutoCAD: tính năng từng phân hệ, video hướng dẫn ngắn, tải bộ cài và nhóm hỗ trợ. Trang chủ phần mềm, product landing page, nền trời xanh, mặt đường nhựa và vạch vàng.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="TCivil là phần mềm thiết kế đường, san nền, thoát nước chạy trong AutoCAD 2021 đến 2027. Đang miễn phí. Tải bộ cài và xem video hướng dẫn.">
+<meta property="og:title" content="TCivil, thiết kế đường và hạ tầng trong AutoCAD">
+<meta property="og:description" content="Khảo sát, tuyến, trắc dọc, trắc ngang, san nền, thoát nước, nút giao. Đang miễn phí.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://hoangvanthai1985.github.io/TCivil-CapNhat/img/chia-se.jpg">
+<meta property="og:url" content="https://hoangvanthai1985.github.io/TCivil-CapNhat/">
+<link rel="canonical" href="https://hoangvanthai1985.github.io/TCivil-CapNhat/">
+<meta name="theme-color" content="#8db4df">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--troi:#8db4df;--nhua:#262c31;--nhua2:#323a41;--vach:#ffc72c;--xanh:#0b4fa3;--muc:#141b21;--phu:#4a555f;--vien:#d9dee2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--muc);font:16px/1.6 "Be Vietnam Pro",system-ui,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+h1,h2,h3{line-height:1.15;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(34px,4.7vw,56px);font-weight:700;max-width:15em}
+h2{font-size:clamp(28px,3.3vw,42px);font-weight:700}
+h3{font-size:19px;font-weight:600}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--xanh)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--xanh);outline-offset:3px}
+.toi :focus-visible{outline-color:var(--vach)}
+.trong{max-width:1240px;margin-inline:auto;padding-inline:clamp(16px,4vw,40px)}
+section{padding-block:clamp(52px,7vw,96px)}
+.nut{display:inline-flex;align-items:center;justify-content:center;gap:.35em;min-height:52px;padding:12px 24px;border-radius:6px;border:2px solid var(--nhua);background:none;font-weight:600;text-decoration:none;color:var(--muc);text-align:center}
+.nut.chinh{background:var(--nhua);color:#fff}
+.nut:hover{background:#fff;border-color:#fff}.nut.chinh:hover{background:var(--xanh);border-color:var(--xanh);color:#fff}
+
+/* đầu trang */
+.dau{background:var(--troi);position:relative;overflow:hidden}
+.thanh{display:flex;align-items:center;gap:8px 28px;padding-block:18px}
+.hieu{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--muc);text-decoration:none;margin-right:auto}
+.hieu img{width:38px;height:38px;border-radius:7px}
+.thanh nav{display:flex;gap:4px 24px}
+.thanh nav a{color:var(--muc);text-decoration:none;font-weight:500;padding-block:10px}
+.thanh nav a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.loi{padding-top:clamp(20px,3vw,44px);position:relative;z-index:1}
+.loi p{max-width:35em;margin-top:18px;font-size:18px}
+.goi{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.loi small{display:block;margin-top:16px;font-size:15px}
+.canh{display:block;width:100%;min-height:300px;object-fit:cover;object-position:62% 50%;margin-top:-16px;-webkit-mask:linear-gradient(transparent,#000 9%);mask:linear-gradient(transparent,#000 9%)}
+
+/* phân hệ */
+.toi{background:var(--nhua);color:#fff}
+.mo{color:#c3cbd1;max-width:42em;margin-top:14px}
+.bang{display:grid;grid-template-columns:200px minmax(0,1fr);margin-top:36px;background:#1b2024;border-radius:8px;overflow:hidden}
+.ray{display:flex;flex-direction:column;padding-block:8px}
+.ray button{display:flex;align-items:center;gap:12px;min-height:48px;padding:8px 16px;border:0;border-left:4px solid transparent;background:none;text-align:left;font-weight:500;color:#dfe4e8}
+.ray button img{width:24px;height:24px;flex:none}
+.ray button:hover{background:var(--nhua2)}
+.ray button[aria-selected=true]{background:#fff;color:var(--muc);border-left-color:var(--vach)}
+.ray button[aria-selected=true] img{filter:brightness(0)}
+.ray button:focus-visible{outline-offset:-4px}
+.o{background:#fff;color:var(--muc);padding:clamp(18px,2.6vw,32px)}
+.o[hidden]{display:none}
+.o>img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:left top;border-radius:4px;background:var(--nhua)}
+.hai{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px 40px;margin-top:24px}
+.hai h3{font-size:26px}
+.hai .cau{margin-top:8px;font-size:17px}
+.hai ul{margin-top:14px;padding-left:20px;color:var(--phu)}
+.hai li{padding-block:3px}.hai li::marker{color:var(--xanh)}
+.bai{display:flex;flex-direction:column;margin-top:8px}
+.bai button{display:flex;gap:12px;align-items:center;min-height:46px;padding:8px 0;background:none;border:0;border-bottom:1px solid var(--vien);text-align:left;font-weight:500;color:var(--xanh)}
+.bai button:hover span{text-decoration:underline;text-underline-offset:4px}
+.bai button::before,.phim i::before{content:"";flex:none;width:0;height:0;border:7px solid transparent;border-left:11px solid currentColor;border-right:0}
+.bai time{margin-left:auto;color:var(--phu);font-weight:400;font-size:14px}
+.chua{color:var(--phu);margin-top:10px}
+.them{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;margin-top:44px}
+.them img{width:32px;height:32px;margin-bottom:12px}
+.them p{color:#c3cbd1;margin-top:6px}
+
+/* video */
+.loat{margin-top:44px}
+.luoi{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,205px),1fr));gap:24px 20px;margin-top:16px}
+.phim{display:block;width:100%;padding:0;border:0;background:none;text-align:left;font-weight:500;line-height:1.4}
+.phim b{display:block;position:relative;aspect-ratio:16/9;border-radius:5px;overflow:hidden;background:var(--nhua);margin-bottom:10px}
+.phim b img{width:100%;height:100%;object-fit:cover}
+.phim i{position:absolute;left:10px;bottom:10px;display:flex;align-items:center;gap:8px;background:var(--vach);color:var(--muc);font:600 14px/1 "Be Vietnam Pro",system-ui,sans-serif;padding:8px 10px;border-radius:4px}
+.phim i::before{border-width:5px;border-left-width:8px;border-right:0}
+.phim:hover{color:var(--xanh)}
+
+/* tải về */
+.tai{background:var(--vach)}
+.tai .cot,.ho .cot{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px clamp(32px,6vw,88px);align-items:start}
+.tai dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 20px;margin-top:28px}
+.tai dt{font-weight:600}
+.tai .goi{margin-top:24px}
+code{font:14px/1.5 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+.tai ol{padding-left:24px;margin-top:16px}.tai li{padding:5px 0 5px 4px}.tai li::marker{font-weight:700}
+.tai details{margin-top:28px;border-top:2px solid var(--nhua);padding-top:4px}
+summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600}
+summary::before{content:"+";width:24px;font-size:22px}details[open] summary::before{content:"−"}
+.tai details ul{padding-left:20px}.tai details li{padding-block:3px}
+
+/* hỗ trợ */
+.zalo{display:flex;gap:24px;align-items:center;margin-top:24px}
+.zalo img{width:148px;flex:none;border:1px solid var(--vien);border-radius:6px}
+.ho p{margin-top:12px;max-width:34em}
+.tac{border-left:0}.tac h3{font-size:26px;margin-top:4px}
+.ho .chinh{margin-top:16px}
+footer{background:var(--nhua);color:#c3cbd1;padding-block:36px;font-size:15px}
+footer .trong{display:grid;gap:10px}
+footer strong{color:#fff}
+dialog{border:0;padding:0;width:min(1120px,calc(100vw - 24px));max-width:none;background:var(--nhua);color:#fff;border-radius:8px;overflow:hidden}
+dialog::backdrop{background:rgb(10 14 18/.82)}
+dialog header{display:flex;align-items:center;gap:16px;padding:8px 8px 8px 20px}
+dialog header h3{margin-right:auto}
+dialog button{min-height:44px;padding:8px 16px;background:none;border:1px solid #6a757e;border-radius:5px;color:#fff}
+dialog button:hover{background:var(--nhua2)}
+dialog .man>*{display:block;width:100%;aspect-ratio:16/9;border:0;background:#000;max-height:calc(100vh - 100px)}
+@media(max-width:900px){
+ .bang{grid-template-columns:minmax(0,1fr)}
+ .ray{flex-direction:row;overflow-x:auto;padding:0;scrollbar-width:thin}
+ .ray button{flex:none;flex-direction:column;justify-content:center;gap:4px;font-size:14px;border-left:0;border-top:4px solid transparent;padding:8px 14px}
+ .ray button[aria-selected=true]{border-top-color:var(--vach)}
+ .hai,.tai .cot,.ho .cot{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:640px){
+ .thanh{flex-wrap:wrap}.thanh nav{width:100%;justify-content:space-between;gap:12px;font-size:15px}
+ .goi .nut{flex:1 1 100%}
+ .them{grid-template-columns:minmax(0,1fr)}
+ .luoi{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}
+ .zalo img{width:120px}
+ .o>img{aspect-ratio:4/3}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="dau">
+  <header class="trong thanh">
+    <a class="hieu" href="#dau-trang"><img src="img/logo.svg" alt="">TCivil</a>
+    <nav aria-label="Trang"><a href="#tinh-nang">Tính năng</a><a href="#video">Video</a><a href="#tai-ve">Tải về</a><a href="#ho-tro">Hỗ trợ</a></nav>
+  </header>
+  <div class="trong loi" id="dau-trang">
+    <h1>Thiết kế đường và hạ&nbsp;tầng ngay trong AutoCAD</h1>
+    <p>Từ điểm đo đến trắc dọc, trắc ngang, san nền, thoát nước và bảng khối lượng. Mọi việc nằm trong một bảng bên trái màn hình.</p>
+    <div class="goi"><a class="nut chinh js-tai">Tải TCivil <span class="js-ban"></span></a><button class="nut" data-bai="2.0">Xem giới thiệu 47 giây</button></div>
+    <small>Đang miễn phí. Chạy trên AutoCAD 2021 đến 2027, Windows 64-bit.</small>
+  </div>
+  <img class="canh" src="img/hero.jpg" width="1896" height="712" alt="Đoạn đường có cây xanh và đèn chiếu sáng, chụp từ cửa sổ Xem 3D của TCivil">
+</div>
+
+<main>
+<section class="toi" id="tinh-nang"><div class="trong">
+  <h2>Các phân hệ của TCivil</h2>
+  <p class="mo">Chọn một phân hệ để xem việc làm được và video hướng dẫn của phần đó.</p>
+  <div class="bang"><div class="ray" role="tablist" aria-label="Phân hệ" id="ray"></div><div id="cac-o"></div></div>
+  <div class="them" id="them"></div>
+</div></section>
+
+<section id="video"><div class="trong">
+  <h2>Video hướng dẫn</h2>
+  <p style="max-width:42em;margin-top:14px">Mỗi bài khoảng nửa phút, một việc, quay thật trên phần mềm, có giọng đọc và phụ đề tiếng Việt. Các phân hệ còn lại đang được quay tiếp.</p>
+  <div id="cac-loat"></div>
+</div></section>
+
+<section class="tai" id="tai-ve"><div class="trong cot">
+  <div>
+    <h2>Tải TCivil <span class="js-ban"></span></h2>
+    <div class="goi"><a class="nut chinh js-tai"><span>Tải bộ cài (<span id="mb"></span> MB)</span></a><button class="nut" data-bai="2.1">Xem video cài đặt</button></div>
+    <dl><dt>AutoCAD</dt><dd>2021 đến 2027, bản đầy đủ. Không chạy trên AutoCAD LT.</dd><dt>Windows</dt><dd>64-bit</dd><dt>Ngày phát hành</dt><dd id="ngay"></dd><dt>Giá</dt><dd>Hiện dùng miễn phí</dd></dl>
+    <details><summary>Mã kiểm tra tệp (SHA-256)</summary><code id="sha"></code></details>
+  </div>
+  <div>
+    <h3>Cách cài</h3>
+    <ol>
+      <li>Lưu bản vẽ và đóng AutoCAD.</li>
+      <li>Mở bộ cài, đọc điều khoản rồi đồng ý để cài.</li>
+      <li>Mở biểu tượng TCivil ngoài màn hình. Mở bằng biểu tượng này thì AutoCAD mới có TCivil.</li>
+      <li>Muốn lên bản mới, vào Cài đặt trong bảng, bấm Kiểm tra bản mới.</li>
+    </ol>
+    <p style="margin-top:14px">Bộ cài chưa có chữ ký số, nên Windows có thể hỏi lại trước khi chạy. Hãy tải từ trang này và so mã SHA-256 nếu cần chắc chắn.</p>
+    <details open><summary>Có gì mới trong bản này</summary><ul id="moi"></ul></details>
+  </div>
+</div></section>
+
+<section class="ho" id="ho-tro"><div class="trong cot">
+  <div>
+    <h2>Hỗ trợ</h2>
+    <div class="zalo"><img src="img/zalo.svg" width="148" height="148" alt="Mã QR vào nhóm Zalo hỗ trợ TCivil"><div><h3>Nhóm Zalo TCivil</h3><p>Hỏi cách dùng, gửi lỗi, góp ý tính năng. Quét mã bằng điện thoại hoặc bấm nút.</p><a class="nut chinh" href="https://zalo.me/g/xi5zqd5xq3zdxojeepic" target="_blank" rel="noopener">Vào nhóm Zalo</a></div></div>
+  </div>
+  <div class="tac">
+    <p style="margin-top:0">Tác giả</p>
+    <h3>Hoàng Văn Thái</h3>
+    <p>Thư: <a href="mailto:tcivilbim@gmail.com">tcivilbim@gmail.com</a></p>
+    <p>Trong phần mềm, mục Góp ý, báo lỗi gửi được kèm ảnh và bản vẽ. Phản hồi chỉ được gửi khi bạn bấm Gửi.</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="trong"><strong>TCivil</strong><p>Kết quả tính toán cần được người thiết kế kiểm tra trước khi dùng cho công trình. Đối tượng TCivil đã vẽ là đối tượng AutoCAD thông thường, mở được cả khi máy không có TCivil.</p><p>AutoCAD là nhãn hiệu của Autodesk, Inc. TCivil là phần mềm độc lập, không thuộc Autodesk.</p></div></footer>
+
+<dialog id="chieu" aria-labelledby="chieu-ten"><header><h3 id="chieu-ten"></h3><button id="dong">Đóng</button></header><div class="man" id="man"></div></dialog>
+
+<script src="noi-dung.js"></script>
+<script src="trang.js"></script>
+</body>
+</html>

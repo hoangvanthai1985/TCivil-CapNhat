@@ -1,9 +1,7 @@
-# TCivil
+# Trang web TCivil
 
-Nơi đặt bộ cài và thông tin phiên bản của TCivil, phần mềm thiết kế đường và hạ tầng trên AutoCAD 2021 đến 2027.
+Nhánh này chứa trang giới thiệu TCivil, đăng bằng GitHub Pages tại https://hoangvanthai1985.github.io/TCivil-CapNhat/. Tệp phát hành `phat-hanh.json` nằm ở nhánh `main`.
 
-`phat-hanh.json` là tệp có chữ ký mà TCivil đọc để biết bản mới. Góp ý, báo lỗi: tcivilbim@gmail.com.
-
-## Tải bộ cài
-
-[TCivil 0.120.9](https://raw.githubusercontent.com/hoangvanthai1985/TCivil-CapNhat/ban-0.120.9/TCivil-CaiDat-0.120.9.exe), cho AutoCAD 2021 đến 2027 bản đầy đủ trên Windows 64-bit. Lưu bản vẽ và đóng AutoCAD trước khi cài.
+- `noi-dung.js`: chữ, danh sách phân hệ, danh sách video. Có video trên YouTube thì thêm `yt` (mã video) và `giay` (mốc bắt đầu).
+- `index.html`, `trang.js`: khung trang và cách hoạt động.
+- Số bản và link tải tự đọc từ `phat-hanh.json` ở nhánh `main`.
