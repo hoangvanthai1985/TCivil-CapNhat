@@ -46,9 +46,9 @@ const LOAT_VIDEO = [
     { so: "1.6", ten: "Bảng và mặt cắt", dai: 37, yt: "2HQZBDjajcY", giay: 198 },
     { so: "1.7", ten: "Sửa lưới, chừa ao", dai: 31, yt: "2HQZBDjajcY", giay: 238 } ] },
   { ten: "Trắc dọc", bai: [
-    { so: "5.1", ten: "Vẽ trắc dọc", dai: 33, giay: 0 },
-    { so: "5.2", ten: "Thiết kế đường đỏ", dai: 36, giay: 36 },
-    { so: "5.3", ten: "So sánh phương án", dai: 37, giay: 75 } ] },
+    { so: "5.1", ten: "Vẽ trắc dọc", dai: 33, giay: 0, yt: "mf3_SyJ3J8s" },
+    { so: "5.2", ten: "Thiết kế đường đỏ", dai: 36, giay: 36, yt: "mf3_SyJ3J8s" },
+    { so: "5.3", ten: "So sánh phương án", dai: 37, giay: 75 } ], yt: "mf3_SyJ3J8s" },
   { ten: "Trắc ngang", bai: [
     { so: "6.1", ten: "Vẽ trắc ngang", dai: 34, giay: 0 },
     { so: "6.2", ten: "Thiết kế mặt cắt, khuôn", dai: 39, giay: 36 },
