@@ -2,6 +2,7 @@
 const $ = id => document.getElementById(id);
 const BAI = Object.fromEntries(LOAT_VIDEO.flatMap(l => l.bai).map(b => [b.so, b]));
 const phut = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+const nutBai = s => `<button data-bai="${s}"><span>${BAI[s].ten}</span><time>${phut(BAI[s].dai)}</time></button>`;
 
 // Phân hệ
 $("ray").innerHTML = PHAN_HE.map(p =>
@@ -12,11 +13,11 @@ $("cac-o").innerHTML = PHAN_HE.map(p => `
     <div class="hai">
       <div><h3>${p.ten}</h3><p class="cau">${p.cau}</p><ul>${p.y.map(y => `<li>${y}</li>`).join("")}</ul></div>
       <div><strong>Video hướng dẫn</strong>${p.video.length
-        ? `<div class="bai">${p.video.map(s => `<button data-bai="${s}"><span>${BAI[s].ten}</span><time>${phut(BAI[s].dai)}</time></button>`).join("")}</div>`
+        ? `<div class="bai">${p.video.map(nutBai).join("")}</div>`
         : `<p class="chua">Video của phần này đang được quay. Trong lúc chờ, bấm Trợ giúp trên bảng của phần mềm để đọc hướng dẫn.</p>`}</div>
     </div>
   </div>`).join("");
-$("them").innerHTML = THEM.map(t => `<div id="${t.ma}"><img src="img/i/${t.ma}.svg" alt=""><h3>${t.ten}</h3><p>${t.cau}</p></div>`).join("");
+$("them").innerHTML = THEM.map(t => `<div id="${t.ma}"><img src="img/i/${t.ma}.svg" alt=""><h3>${t.ten}</h3><p>${t.cau}</p><div class="bai">${t.video.map(nutBai).join("")}</div></div>`).join("");
 
 function chon(ma) {
   for (const p of PHAN_HE) {

@@ -3,19 +3,20 @@
 
 const PHAT_HANH = {            // Dùng khi không đọc được tệp phát hành
   url: "https://raw.githubusercontent.com/hoangvanthai1985/TCivil-CapNhat/main/phat-hanh.json",
-  phienBan: "0.120.9",
-  ngay: "25/12/2026",
-  taiVe: "https://raw.githubusercontent.com/hoangvanthai1985/TCivil-CapNhat/ban-0.120.9/TCivil-CaiDat-0.120.9.exe",
-  sha256: "e4cd4185f3b296d88aa08b440fe05edd8a3d1d242ccc1f5f6dcfd052d1853e92",
-  dungLuong: 16193578,
+  phienBan: "0.122.3",
+  ngay: "26/12/2026",
+  taiVe: "https://raw.githubusercontent.com/hoangvanthai1985/TCivil-CapNhat/ban-0.122.3/TCivil-CaiDat-0.122.3.exe",
+  sha256: "fb8e1226b1cebcceb8c603c548f85e59b01d75a40e8f8b77ddc4862fd8d2805e",
+  dungLuong: 16226895,
   noiDungMoi: [
-    "San nền: bấm vào giữa ao, nhà để thêm hoặc bớt vùng bỏ qua; đổi đường bao thì lưới tự xếp lại khi lô mới lớn hơn; sửa taluy ở đường phẳng cao độ 0.",
-    "Sau khi đổi đường bao san nền, bấm Cập nhật bảng để bảng khối lượng đã vẽ lấy số mới.",
-    "Tuyến, cọc: nhập và xuất file .ntd ngay trên bảng, giữ đúng cong chuyển tiếp.",
-    "Nút giao: đồng mức, cao độ, đảo, dải phân cách chọn sẵn trên bảng.",
-    "Trắc dọc: vẽ lại chỗ khác chỉ hỏi điểm đặt.",
-    "Thoát nước: nhắc khi tuyến cống vẽ ngược chiều nước chảy.",
-    "Câu hỏi của lệnh hiện cả trên bảng bên trái."
+    "Khối lượng: nền đắp cao trên đường cũ dùng khuôn áo đường mới, không còn tính cả chiều cao đắp là bù vênh. Công trình có đường cũ nằm dưới nền đắp cao cần bấm tính lại diện tích.",
+    "Trắc ngang: vẽ lại vẫn giữ đường lún; giảm bề rộng mỗi bên thì mép đường tự nhiên được nội suy đúng.",
+    "Trắc dọc: đổi phương án đường đỏ vẫn giữ cao độ thiết kế ở cọc cuối; nhập LandXML vẽ được trắc dọc theo đường tự nhiên trong tệp.",
+    "Thoát nước: thêm dốc nước, bậc nước trên mái taluy, có tính thuỷ lực và bảng khối lượng.",
+    "San nền: bấm 2 điểm trên bình đồ để lấy góc nghiêng ô lưới.",
+    "Tuyến, cọc: tên các cọc sát nhau tự lùi ra để không chồng chữ.",
+    "Câu hỏi của lệnh chọn sẵn ngay trên bảng bên trái, ít phải gõ ở dòng lệnh.",
+    "Mỗi phần có nút Video hướng dẫn; mục Giới thiệu có trang web và nhóm Zalo hỗ trợ."
   ]
 };
 
@@ -43,7 +44,39 @@ const LOAT_VIDEO = [
     { so: "1.4", ten: "Cân bằng đào đắp", dai: 28, yt: "2HQZBDjajcY", giay: 130 },
     { so: "1.5", ten: "Taluy quanh lô", dai: 34, yt: "2HQZBDjajcY", giay: 161 },
     { so: "1.6", ten: "Bảng và mặt cắt", dai: 37, yt: "2HQZBDjajcY", giay: 198 },
-    { so: "1.7", ten: "Sửa lưới, chừa ao", dai: 31, yt: "2HQZBDjajcY", giay: 238 } ] }
+    { so: "1.7", ten: "Sửa lưới, chừa ao", dai: 31, yt: "2HQZBDjajcY", giay: 238 } ] },
+  { ten: "Trắc dọc", bai: [
+    { so: "5.1", ten: "Vẽ trắc dọc", dai: 33, giay: 0 },
+    { so: "5.2", ten: "Thiết kế đường đỏ", dai: 36, giay: 36 },
+    { so: "5.3", ten: "So sánh phương án", dai: 37, giay: 75 } ] },
+  { ten: "Trắc ngang", bai: [
+    { so: "6.1", ten: "Vẽ trắc ngang", dai: 34, giay: 0 },
+    { so: "6.2", ten: "Thiết kế mặt cắt, khuôn", dai: 39, giay: 36 },
+    { so: "6.3", ten: "Địa vật trên trắc ngang", dai: 31, giay: 78 },
+    { so: "6.4", ten: "Tường chắn, gia cố mái", dai: 37, giay: 112 },
+    { so: "6.5", ten: "Tính lún nền đắp", dai: 37, giay: 152 } ] },
+  { ten: "Khối lượng và in ấn", bai: [
+    { so: "7.1", ten: "Tính diện tích đào đắp", dai: 33, giay: 0 },
+    { so: "7.2", ten: "Bảng khối lượng", dai: 30, giay: 35 },
+    { so: "7.3", ten: "Điều phối đất", dai: 28, giay: 68 },
+    { so: "7.4", ten: "Bảng tiên lượng", dai: 27, giay: 99 },
+    { so: "7.5", ten: "Chia tờ, in PDF", dai: 37, giay: 129 } ] },
+  { ten: "Nút giao", bai: [
+    { so: "8.1", ten: "Tạo nút giao", dai: 38, giay: 0 },
+    { so: "8.2", ten: "Vuốt nối đường nhánh", dai: 33, giay: 40 },
+    { so: "8.3", ten: "Kiểm tra vệt xe", dai: 32, giay: 76 } ] },
+  { ten: "Thoát nước", bai: [
+    { so: "9.1", ten: "Tạo mạng thoát nước", dai: 34, giay: 0 },
+    { so: "9.2", ten: "Tính thủy lực", dai: 34, giay: 36 },
+    { so: "9.3", ten: "Cao độ, trắc dọc cống", dai: 36, giay: 73 },
+    { so: "9.4", ten: "Cống ngang, rãnh dọc", dai: 40, giay: 112 } ] },
+  { ten: "An toàn giao thông", bai: [
+    { so: "10.1", ten: "Vẽ vạch sơn", dai: 37, giay: 0 },
+    { so: "10.2", ten: "Biển báo và phòng hộ", dai: 45, giay: 40 } ] },
+  { ten: "Vệ tinh, 3D và AI", bai: [
+    { so: "11.1", ten: "Chèn ảnh vệ tinh", dai: 31, giay: 0 },
+    { so: "11.2", ten: "Xem mô hình 3D", dai: 39, giay: 34 },
+    { so: "11.3", ten: "Hỏi trợ lý AI", dai: 43, giay: 76 } ] }
 ];
 
 // ma: dùng làm địa chỉ, ví dụ .../#san-nen. Phần mềm trỏ tới các địa chỉ này nên đừng đổi.
@@ -59,32 +92,32 @@ const PHAN_HE = [
     video: ["4.4", "4.5"] },
   { ma: "trac-doc", ten: "Trắc dọc", cau: "Vẽ đường đỏ, bố trí cong đứng và so sánh phương án.",
     y: ["Trắc dọc tự nhiên theo cọc, đứt thước khi chênh cao lớn", "Đường đỏ bấm từng điểm đổi dốc hoặc lấy từ polyline có sẵn", "Nhiều phương án đường đỏ trên một tuyến", "Mẫu bảng tuỳ chỉnh: bật tắt, đổi tên, đổi thứ tự dòng", "Trích đoạn trắc dọc với tỷ lệ riêng"],
-    video: [] },
+    video: ["5.1", "5.2", "5.3"] },
   { ma: "trac-ngang", ten: "Trắc ngang", cau: "Thiết kế một mặt cắt, áp cho cả dải cọc.",
     y: ["Phần xe chạy, lề, vỉa hè, rãnh, taluy, đánh cấp, vét bùn", "Khuôn áo đường, mặt đường cũ, địa vật", "Kiểm toán áo đường mềm TCCS 38:2022, bê tông xi măng TCCS 39:2022", "Ổn định mái taluy theo Bishop, lún nền đắp", "Tường chắn, gia cố mái kèm bảng khối lượng"],
-    video: [] },
+    video: ["6.1", "6.2", "6.3", "6.4", "6.5"] },
   { ma: "khoi-luong", ten: "Khối lượng", cau: "Diện tích từng mặt cắt ra bảng, bảng ra Excel.",
-    y: ["Diện tích đào, đắp, vét, khuôn theo công thức tự khai", "Bảng khối lượng theo cọc và bảng tổng hợp toàn tuyến", "Biểu đồ điều phối đất, cự ly vận chuyển", "Thống kê bán kính cong, độ dốc dọc"],
-    video: [] },
+    y: ["Diện tích đào, đắp, vét, khuôn theo công thức tự khai", "Bảng khối lượng theo cọc và bảng tổng hợp toàn tuyến", "Biểu đồ điều phối đất, cự ly vận chuyển", "Bảng tiên lượng có mã hiệu, xuất Excel", "Thống kê bán kính cong, độ dốc dọc"],
+    video: ["7.1", "7.2", "7.3", "7.4"] },
   { ma: "san-nen", ten: "San nền", cau: "Chia lưới ô, tính đào đắp, tìm cao độ để đào vừa đủ đắp.",
     y: ["Lưới có góc nghiêng, đường bao bất kỳ, chừa ao và nhà", "Mặt thiết kế phẳng, dốc hoặc theo mô hình", "Tìm cao độ cân bằng theo hệ số đắp", "Taluy quanh lô, mái riêng cho từng đoạn, giật cơ", "Mặt cắt, bảng khối lượng, xuất Excel"],
     video: ["1.0", "1.1", "1.2", "1.3", "1.4", "1.5", "1.6", "1.7"] },
   { ma: "thoat-nuoc", ten: "Thoát nước", cau: "Mạng nước mưa, nước thải từ hố ga đến trắc dọc cống.",
-    y: ["Phát sinh hố ga, ống theo tuyến; giếng thu dọc bó vỉa", "Thuỷ lực: lưu lượng cộng dồn, chọn đường kính và độ dốc", "Thiết kế cao độ đáy cống theo mặt đất", "Cống ngang, rãnh dọc, mặt cắt và khối lượng", "Trắc dọc thoát nước, bảng thống kê, chia tờ in"],
-    video: [] },
+    y: ["Phát sinh hố ga, ống theo tuyến; giếng thu dọc bó vỉa", "Thuỷ lực: lưu lượng cộng dồn, chọn đường kính và độ dốc", "Thiết kế cao độ đáy cống theo mặt đất", "Cống ngang, rãnh dọc, dốc nước, bậc nước, mặt cắt và khối lượng", "Trắc dọc thoát nước, bảng thống kê, chia tờ in"],
+    video: ["9.1", "9.2", "9.3", "9.4"] },
   { ma: "nut-giao", ten: "Nút giao", cau: "Nút cùng mức và vòng xuyến, có bề mặt và khối lượng.",
     y: ["Bán kính bó vỉa, vỉa hè từng góc, làn rẽ phải", "Bề mặt nút vuốt nối các nhánh, đồng mức thiết kế", "Đảo giao thông, mở dải phân cách, hạ hè", "Mặt cắt, taluy, khối lượng trong nút", "Vệt xe quay, vuốt nối đường nhánh và hẻm"],
-    video: [] },
+    video: ["8.1", "8.2", "8.3"] },
   { ma: "atgt", ten: "An toàn giao thông", ngan: "ATGT", cau: "Chọn vạch sơn, biển báo qua hình rồi đặt lên tuyến.",
     y: ["Vạch dọc, vạch ngang, mắt võng, mũi tên làn", "Trụ biển ghi lý trình, gắn biển từ thư viện có hình", "Cọc tiêu, hộ lan, cột Km và cọc H theo QCVN 41:2024", "Bảng thống kê vạch và biển, có hình kèm ý nghĩa"],
-    video: [] },
+    video: ["10.1", "10.2"] },
   { ma: "xem-3d", ten: "Xem 3D", cau: "Dựng cả công trình thành mô hình rồi chạy xe dọc tuyến.",
     y: ["Gộp tuyến, nút giao, san nền, cống, vạch sơn, biển báo", "Chạy xe theo tốc độ chọn, đọc lý trình và độ dốc", "Bấm vào mô hình để xem toạ độ", "Vẽ mô hình 3D vào bản vẽ đúng toạ độ"],
-    video: ["2.0"] }
+    video: ["11.2"] }
 ];
 
 const THEM = [
-  { ma: "ve-tinh", ten: "Vệ tinh, bản đồ", cau: "Đưa ảnh vệ tinh, ảnh flycam, file quy hoạch và KML vào bản vẽ theo toạ độ VN-2000." },
-  { ma: "in-an", ten: "In ấn", cau: "Chia tờ bình đồ, trắc dọc, trắc ngang theo khổ giấy, dùng khung tên của đơn vị, in ra một file PDF." },
-  { ma: "ai", ten: "Trợ lý AI", cau: "Hỏi Claude, ChatGPT hoặc Antigravity về bản vẽ đang mở. Thay đổi nào cũng chờ bạn duyệt." }
+  { ma: "ve-tinh", ten: "Vệ tinh, bản đồ", cau: "Đưa ảnh vệ tinh, ảnh flycam, file quy hoạch và KML vào bản vẽ theo toạ độ VN-2000.", video: ["11.1"] },
+  { ma: "in-an", ten: "In ấn", cau: "Chia tờ bình đồ, trắc dọc, trắc ngang theo khổ giấy, dùng khung tên của đơn vị, in ra một file PDF.", video: ["7.5"] },
+  { ma: "ai", ten: "Trợ lý AI", cau: "Hỏi Claude, ChatGPT hoặc Antigravity về bản vẽ đang mở. Thay đổi nào cũng chờ bạn duyệt.", video: ["11.3"] }
 ];
