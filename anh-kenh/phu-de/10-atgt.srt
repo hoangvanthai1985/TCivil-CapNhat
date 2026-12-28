@@ -1,0 +1,55 @@
+1
+00:00:02,900 --> 00:00:06,623
+Vẽ vạch sơn cho cả tuyến chỉ trong vài lần bấm.
+
+2
+00:00:07,499 --> 00:00:10,837
+Vào ATGT, chọn loại vạch theo hình minh họa.
+
+3
+00:00:12,499 --> 00:00:16,124
+Nhập khoảng cách tới tim, chọn cọc đầu và cọc cuối.
+
+4
+00:00:17,499 --> 00:00:20,378
+Bấm Vẽ theo tuyến, vạch chạy đúng theo đường cong.
+
+5
+00:00:23,500 --> 00:00:26,398
+Chỗ người đi bộ sang đường thì bấm Tự vẽ.
+
+6
+00:00:30,700 --> 00:00:32,937
+Sửa tuyến xong, bấm Vẽ lại tất cả.
+
+7
+00:00:35,699 --> 00:00:38,121
+Bài tiếp theo: biển báo và phòng hộ.
+
+8
+00:00:42,967 --> 00:00:46,711
+Biển báo, hộ lan và bảng thống kê, làm liền một mạch.
+
+9
+00:00:47,566 --> 00:00:51,720
+Vào thẻ Biển báo, bấm Vẽ trụ biển báo rồi bấm vị trí.
+
+10
+00:00:53,566 --> 00:00:56,816
+Gõ mã hoặc tên biển, bấm Gắn biển vào trụ.
+
+11
+00:01:01,166 --> 00:01:05,275
+Sang thẻ Phòng hộ, chọn hộ lan, chọn đoạn rồi bấm Đặt hộ lan.
+
+12
+00:01:10,166 --> 00:01:12,715
+Vào thẻ Thống kê, số lượng đã có sẵn.
+
+13
+00:01:15,766 --> 00:01:18,284
+Bấm Vẽ bảng, bảng có cả hình từng biển.
+
+14
+00:01:22,166 --> 00:01:25,826
+Hết loạt An toàn giao thông. Bài tiếp theo: ảnh vệ tinh.

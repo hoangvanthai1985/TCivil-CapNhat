@@ -1,0 +1,127 @@
+1
+00:00:02,900 --> 00:00:06,478
+Tính diện tích đào đắp của mọi trắc ngang trong một lần bấm.
+
+2
+00:00:07,499 --> 00:00:10,341
+Vào Khối lượng, thẻ Diện tích, bấm Mẫu chung.
+
+3
+00:00:11,900 --> 00:00:14,112
+Danh mục đào, đắp có sẵn trong bảng.
+
+4
+00:00:16,099 --> 00:00:18,367
+Bấm Tính và điền lên trắc ngang.
+
+5
+00:00:20,500 --> 00:00:23,169
+Diện tích được ghi ngay trên từng trắc ngang.
+
+6
+00:00:24,900 --> 00:00:28,483
+Muốn thêm hạng mục, sửa công thức rồi bấm Thêm thành dòng mới.
+
+7
+00:00:31,700 --> 00:00:33,665
+Bài tiếp theo: bảng khối lượng.
+
+8
+00:00:38,600 --> 00:00:41,605
+Lập bảng khối lượng đào đắp cho cả tuyến.
+
+9
+00:00:42,800 --> 00:00:46,101
+Vào thẻ Bảng khối lượng, chọn đoạn cọc và hạng mục.
+
+10
+00:00:48,200 --> 00:00:50,637
+Mục Tổng khối lượng cho xem kết quả ngay.
+
+11
+00:00:53,000 --> 00:00:55,900
+Bấm Vẽ bảng, rồi bấm một điểm để đặt bảng.
+
+12
+00:00:59,000 --> 00:01:02,154
+Thiết kế thay đổi thì chỉ cần cập nhật bảng đã vẽ.
+
+13
+00:01:04,400 --> 00:01:06,196
+Bài tiếp theo: điều phối đất.
+
+14
+00:01:11,300 --> 00:01:14,103
+Đất đào chở đi đâu, đắp ở chỗ nào?
+
+15
+00:01:15,500 --> 00:01:18,743
+Vào thẻ Điều phối đất, nhập hệ số đào sang đắp.
+
+16
+00:01:20,499 --> 00:01:22,863
+Nhập cự ly dài nhất được chở dọc tuyến.
+
+17
+00:01:24,499 --> 00:01:28,230
+Mục Kết quả cho biết phần đổ đi và phần phải lấy thêm.
+
+18
+00:01:29,499 --> 00:01:32,829
+Bấm Vẽ biểu đồ, rồi bấm điểm đặt trên bản vẽ.
+
+19
+00:01:35,499 --> 00:01:37,203
+Bài tiếp theo: dự toán.
+
+20
+00:01:42,200 --> 00:01:44,474
+Chuyển khối lượng thành bảng tiên lượng.
+
+21
+00:01:46,200 --> 00:01:48,932
+Vào thẻ Dự toán, chọn một hạng mục trong bảng.
+
+22
+00:01:50,799 --> 00:01:53,445
+Nhập mã hiệu, tên công tác và đơn vị.
+
+23
+00:01:55,799 --> 00:01:59,775
+Bấm Gán. Lần sau, hạng mục cùng tên có sẵn mã này.
+
+24
+00:02:01,000 --> 00:02:03,246
+Cuối cùng, bấm Xuất tiên lượng Excel.
+
+25
+00:02:05,200 --> 00:02:07,495
+Bài tiếp theo: chia tờ và in.
+
+26
+00:02:12,100 --> 00:02:15,073
+Chia bản vẽ thành từng tờ, sẵn sàng để in.
+
+27
+00:02:16,300 --> 00:02:20,460
+Vào In ấn, chọn loại bản vẽ, khổ giấy và tỷ lệ.
+
+28
+00:02:21,700 --> 00:02:24,507
+Bấm Chia tờ, mỗi tờ thành một trang in riêng.
+
+29
+00:02:26,700 --> 00:02:31,260
+Vào thẻ Khung tên, nhập nội dung rồi bấm Lưu và cập nhật các tờ.
+
+30
+00:02:32,700 --> 00:02:36,319
+Vào thẻ Danh sách tờ, bấm đúp một dòng để mở tờ đó.
+
+31
+00:02:38,700 --> 00:02:41,689
+Bấm In ra PDF, cả tập nằm chung một tệp.
+
+32
+00:02:43,300 --> 00:02:47,592
+Hết loạt Khối lượng và in ấn. Bài tiếp theo: nút giao.

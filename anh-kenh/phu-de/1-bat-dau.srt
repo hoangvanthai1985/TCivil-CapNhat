@@ -1,0 +1,103 @@
+1
+00:00:02,900 --> 00:00:07,469
+Khảo sát, thiết kế đường, san nền, thoát nước, gọn trong một bảng.
+
+2
+00:00:07,919 --> 00:00:10,940
+Đây là TCivil, chạy ngay trong AutoCAD.
+
+3
+00:00:11,390 --> 00:00:13,437
+Từ điểm đo, dựng mô hình địa hình.
+
+4
+00:00:14,590 --> 00:00:17,519
+Vẽ tuyến, bố trí đường cong và siêu cao.
+
+5
+00:00:17,969 --> 00:00:20,908
+Trắc dọc: vẽ đường đỏ, so sánh phương án.
+
+6
+00:00:21,358 --> 00:00:23,740
+Trắc ngang: áp một khuôn cho cả tuyến.
+
+7
+00:00:25,158 --> 00:00:27,606
+Khối lượng ra bảng, xuất được Excel.
+
+8
+00:00:28,056 --> 00:00:30,928
+San nền: tìm cao độ để đào vừa đủ đắp.
+
+9
+00:00:32,856 --> 00:00:36,419
+Nút giao, thoát nước, vạch sơn, biển báo đều có sẵn.
+
+10
+00:00:37,856 --> 00:00:40,298
+Xem lại cả công trình bằng hình 3D.
+
+11
+00:00:43,856 --> 00:00:47,920
+TCivil đang miễn phí. Mời bạn cài và dùng thử.
+
+12
+00:00:52,333 --> 00:00:54,346
+Cài TCivil chỉ vài lần bấm.
+
+13
+00:00:55,132 --> 00:00:58,495
+Lưu bản vẽ, đóng AutoCAD, rồi mở bộ cài.
+
+14
+00:00:58,945 --> 00:01:01,941
+Bấm Tiến, đọc điều khoản, rồi đồng ý để cài.
+
+15
+00:01:04,945 --> 00:01:07,996
+Cài xong, màn hình có biểu tượng TCivil.
+
+16
+00:01:08,446 --> 00:01:12,344
+Mở bằng biểu tượng này thì AutoCAD mới có TCivil.
+
+17
+00:01:13,046 --> 00:01:16,356
+Muốn lên bản mới, vào Cài đặt, bấm Kiểm tra bản mới.
+
+18
+00:01:19,046 --> 00:01:22,504
+Bấm Cập nhật, TCivil tự tải rồi mở bộ cài.
+
+19
+00:01:26,046 --> 00:01:28,460
+Bài tiếp theo: làm quen bảng bên trái.
+
+20
+00:01:33,133 --> 00:01:36,177
+Mọi việc của TCivil nằm trong bảng bên trái.
+
+21
+00:01:36,627 --> 00:01:39,533
+Cột ngoài cùng là các phân hệ, bấm để mở.
+
+22
+00:01:41,627 --> 00:01:45,506
+Hàng trên là các thẻ, làm lần lượt từ trái sang phải.
+
+23
+00:01:47,027 --> 00:01:51,633
+Không nhớ nút ở đâu thì vào Cài đặt, thẻ Danh mục, gõ tên cần tìm.
+
+24
+00:01:54,027 --> 00:01:58,839
+Bật lệnh tắt trong Cài đặt, rồi gõ TCSN là mở ngay San nền.
+
+25
+00:02:01,027 --> 00:02:04,387
+Bấm Trợ giúp để đọc hướng dẫn của đúng thẻ đang mở.
+
+26
+00:02:06,027 --> 00:02:07,974
+Bài tiếp theo: vẽ đường đồng mức.

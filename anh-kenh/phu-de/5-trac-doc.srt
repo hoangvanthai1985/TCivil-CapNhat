@@ -1,0 +1,83 @@
+1
+00:00:02,900 --> 00:00:05,483
+Vẽ trắc dọc của cả tuyến chỉ bằng một nút.
+
+2
+00:00:06,900 --> 00:00:09,427
+Vào Trắc dọc, bấm Vẽ trắc dọc.
+
+3
+00:00:10,900 --> 00:00:13,707
+Bấm một chỗ trống trên bản vẽ để đặt hình.
+
+4
+00:00:15,900 --> 00:00:19,883
+Tên cọc, khoảng cách và cao độ tự nhiên có sẵn trong bảng.
+
+5
+00:00:20,900 --> 00:00:24,477
+Đổi tỷ lệ hoặc mức so sánh, rồi bấm Áp dụng.
+
+6
+00:00:27,299 --> 00:00:30,438
+Cọc hay địa hình thay đổi thì bấm Cập nhật.
+
+7
+00:00:32,299 --> 00:00:33,866
+Bài tiếp theo: đường đỏ.
+
+8
+00:00:39,200 --> 00:00:41,602
+Thiết kế đường đỏ ngay trên trắc dọc.
+
+9
+00:00:43,200 --> 00:00:46,236
+Vào thẻ Đường đỏ, chọn Bấm điểm trên trắc dọc.
+
+10
+00:00:47,799 --> 00:00:51,452
+Bấm lần lượt các điểm đổi dốc, xong thì nhấn Enter.
+
+11
+00:00:54,399 --> 00:00:58,026
+Chọn một điểm trong bảng, sửa cao độ rồi bấm Áp dụng.
+
+12
+00:01:00,999 --> 00:01:03,014
+Bấm Đặt cong đứng theo tiêu chuẩn.
+
+13
+00:01:06,399 --> 00:01:09,594
+Xem mục Kiểm tra để biết đường đỏ đã đạt chưa.
+
+14
+00:01:10,999 --> 00:01:13,225
+Bài tiếp theo: so sánh phương án.
+
+15
+00:01:17,900 --> 00:01:21,512
+So sánh các phương án đường đỏ theo khối lượng đào đắp.
+
+16
+00:01:22,499 --> 00:01:25,974
+Vào thẻ Phương án, nhập bề rộng nền và mái taluy.
+
+17
+00:01:28,900 --> 00:01:32,488
+Đặt dốc lớn nhất, rồi bấm Đề xuất phương án mới.
+
+18
+00:01:34,900 --> 00:01:37,439
+Khối lượng từng phương án hiện ngay trong bảng.
+
+19
+00:01:38,900 --> 00:01:41,811
+Bấm đúp một dòng để đổi phương án trên trắc dọc.
+
+20
+00:01:44,700 --> 00:01:48,181
+Đặt lại tên để dễ nhận ra phương án đã chọn.
+
+21
+00:01:49,900 --> 00:01:52,895
+Hết loạt Trắc dọc. Bài tiếp theo: trắc ngang.

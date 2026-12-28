@@ -1,0 +1,143 @@
+1
+00:00:02,900 --> 00:00:05,090
+Có một đường sườn là tạo được tuyến.
+
+2
+00:00:06,100 --> 00:00:08,289
+Vẽ đường sườn bằng một polyline.
+
+3
+00:00:10,100 --> 00:00:13,071
+Vào Tuyến, bấm Tạo tuyến, rồi chọn đường sườn.
+
+4
+00:00:15,300 --> 00:00:18,195
+Chọn tiêu chuẩn, cấp đường và vận tốc thiết kế.
+
+5
+00:00:20,700 --> 00:00:24,382
+Bán kính từng đỉnh được tính sẵn, sửa ngay trong bảng.
+
+6
+00:00:25,700 --> 00:00:28,600
+Bấm Tạo tuyến, tim đường và đường cong hiện ngay.
+
+7
+00:00:31,100 --> 00:00:33,933
+Kéo một đỉnh trên bình đồ, tuyến tự cập nhật.
+
+8
+00:00:37,100 --> 00:00:39,712
+Bài tiếp theo: đường cong và siêu cao.
+
+9
+00:00:44,200 --> 00:00:47,586
+Sửa đường cong và đối chiếu tiêu chuẩn ngay trên bảng.
+
+10
+00:00:48,200 --> 00:00:50,687
+Vào thẻ Đường cong, chọn một đỉnh.
+
+11
+00:00:52,200 --> 00:00:56,210
+Nhập bán kính và chiều dài chuyển tiếp. Chữ đỏ là chưa đạt.
+
+12
+00:00:58,600 --> 00:01:00,937
+Bấm Áp dụng, tuyến vẽ lại theo số mới.
+
+13
+00:01:03,200 --> 00:01:06,750
+Siêu cao và mở rộng để trống thì tự tra tiêu chuẩn.
+
+14
+00:01:07,800 --> 00:01:10,543
+Bấm Biểu đồ siêu cao, rồi chọn chỗ đặt.
+
+15
+00:01:14,400 --> 00:01:16,442
+Bài tiếp theo: kiểm tra tuyến.
+
+16
+00:01:21,500 --> 00:01:24,337
+Kiểm tra cả tuyến theo tiêu chuẩn, chỉ một nút.
+
+17
+00:01:25,099 --> 00:01:28,070
+Vào thẻ Kiểm tra, xem lại cấp đường và tốc độ.
+
+18
+00:01:29,500 --> 00:01:32,240
+Bấm Kiểm tra, các chỗ chưa đạt hiện thành bảng.
+
+19
+00:01:34,300 --> 00:01:36,138
+Chọn một dòng để đọc lý do.
+
+20
+00:01:38,100 --> 00:01:40,453
+Bấm đúp để tới đúng chỗ trên bình đồ.
+
+21
+00:01:42,500 --> 00:01:44,392
+Sửa xong, bấm Kiểm tra lại.
+
+22
+00:01:51,100 --> 00:01:53,496
+Bài tiếp theo: phát sinh cọc.
+
+23
+00:01:58,200 --> 00:02:00,650
+Cắm cọc cho cả tuyến trong vài giây.
+
+24
+00:02:01,799 --> 00:02:04,358
+Vào Cọc, nhập khoảng cách cọc chi tiết.
+
+25
+00:02:07,399 --> 00:02:10,036
+Bấm Phát sinh cọc, tên cọc hiện dọc tuyến.
+
+26
+00:02:12,200 --> 00:02:17,735
+Đánh dấu thêm cọc đường cong, cọc Km và cọc H, rồi bấm Phát sinh lại.
+
+27
+00:02:19,200 --> 00:02:23,863
+Cần thêm cọc thì ghi lý trình và tên, rồi bấm Chèn theo danh sách.
+
+28
+00:02:26,200 --> 00:02:29,726
+Bấm Kiểm tra cọc để tìm cọc trùng tên hoặc quá sát nhau.
+
+29
+00:02:33,200 --> 00:02:35,703
+Bài tiếp theo: cao độ và nhóm cọc.
+
+30
+00:02:40,300 --> 00:02:43,736
+Lấy cao độ tự nhiên cho mọi cọc từ mô hình địa hình.
+
+31
+00:02:44,300 --> 00:02:47,438
+Vào thẻ Cao độ, chọn mô hình và bề rộng hai bên.
+
+32
+00:02:49,899 --> 00:02:52,849
+Bấm Lấy cao độ, mọi cọc có số liệu ngay.
+
+33
+00:02:54,899 --> 00:02:57,375
+Bấm Hiện điểm mia để xem trên bình đồ.
+
+34
+00:02:59,900 --> 00:03:04,190
+Muốn làm riêng vài cọc thì vào thẻ Nhóm, chọn cọc rồi lưu nhóm.
+
+35
+00:03:07,900 --> 00:03:11,606
+Nhóm này dùng lại khi lấy cao độ và khi vẽ trắc ngang.
+
+36
+00:03:13,300 --> 00:03:16,432
+Hết loạt Tuyến và cọc. Bài tiếp theo: trắc dọc.

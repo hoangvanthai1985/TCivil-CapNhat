@@ -1,0 +1,79 @@
+1
+00:00:02,900 --> 00:00:05,324
+Đưa ảnh vệ tinh vào nằm dưới bản vẽ.
+
+2
+00:00:07,300 --> 00:00:09,936
+Vào Vệ tinh, chọn tỉnh để đúng hệ tọa độ.
+
+3
+00:00:12,500 --> 00:00:14,443
+Chọn nguồn ảnh và độ nét.
+
+4
+00:00:16,900 --> 00:00:20,134
+Bấm Lấy ảnh vào bản vẽ, rồi quét vùng cần lấy.
+
+5
+00:00:23,300 --> 00:00:25,751
+Ảnh nằm đúng tọa độ, ngay dưới nét vẽ.
+
+6
+00:00:29,700 --> 00:00:32,088
+Bài tiếp theo: xem mô hình ba chiều.
+
+7
+00:00:37,000 --> 00:00:39,233
+Xem con đường vừa thiết kế như thật.
+
+8
+00:00:41,000 --> 00:00:44,340
+Vào Xem 3D, đánh dấu những phần muốn đưa vào mô hình.
+
+9
+00:00:45,599 --> 00:00:48,252
+Nhập khoảng cách cây xanh và đèn đường.
+
+10
+00:00:49,800 --> 00:00:52,015
+Bấm Xem 3D để mở mô hình.
+
+11
+00:00:54,899 --> 00:00:57,993
+Xoay, phóng to, rồi cho xe chạy dọc tuyến.
+
+12
+00:01:06,299 --> 00:01:09,975
+Bấm Chia sẻ để gửi cho người khác xem trên điện thoại.
+
+13
+00:01:11,699 --> 00:01:13,999
+Bài tiếp theo: hỏi trợ lý AI.
+
+14
+00:01:19,200 --> 00:01:21,599
+Hỏi bản vẽ của bạn bằng lời thường.
+
+15
+00:01:22,999 --> 00:01:27,236
+Vào AI, mở cổng AI rồi chọn nơi trả lời.
+
+16
+00:01:30,399 --> 00:01:32,291
+Gõ câu hỏi rồi bấm Gửi.
+
+17
+00:01:34,599 --> 00:01:38,418
+Trợ lý đọc số liệu từ bản vẽ và trả lời ngay trên bảng.
+
+18
+00:01:40,599 --> 00:01:44,681
+Muốn sửa bản vẽ, trợ lý gửi đề xuất, bạn bấm Duyệt mới làm.
+
+19
+00:01:50,999 --> 00:01:54,124
+Trợ lý có thể nhầm, nhớ kiểm tra lại số liệu.
+
+20
+00:01:55,399 --> 00:01:59,913
+Vậy là hết các bài hướng dẫn TCivil. Chúc bạn làm việc thuận lợi.

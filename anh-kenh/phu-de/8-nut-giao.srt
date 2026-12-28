@@ -1,0 +1,87 @@
+1
+00:00:02,900 --> 00:00:05,609
+Hai tuyến gặp nhau là tạo được nút giao.
+
+2
+00:00:06,699 --> 00:00:10,475
+Vào Nút giao, chọn chỗ hai tuyến gặp nhau trong bảng.
+
+3
+00:00:11,700 --> 00:00:14,527
+Nhập bán kính bó vỉa, rồi bấm Tạo nút giao.
+
+4
+00:00:17,100 --> 00:00:20,071
+Vào thẻ Nhánh, góc, sửa bán kính cho từng góc.
+
+5
+00:00:22,100 --> 00:00:25,655
+Bấm Áp dụng cho góc đang chọn, nút được vẽ lại.
+
+6
+00:00:27,100 --> 00:00:29,968
+Vào thẻ Bản vẽ, bảng, bấm Dựng bề mặt.
+
+7
+00:00:32,300 --> 00:00:35,017
+Đường đồng mức của mặt nút hiện ngay trên bản vẽ.
+
+8
+00:00:36,700 --> 00:00:38,666
+Bài tiếp theo: vuốt nối đường nhánh.
+
+9
+00:00:43,800 --> 00:00:46,134
+Vuốt nối đường nhánh vào mép đường chính.
+
+10
+00:00:47,599 --> 00:00:51,349
+Vào thẻ Vuốt nối, nhập bề rộng nhánh và bán kính hai bên.
+
+11
+00:00:52,999 --> 00:00:56,020
+Bấm Chọn tim nhánh mới, rồi bấm vào tim nhánh.
+
+12
+00:00:57,599 --> 00:01:00,670
+Miệng nối và cao độ vuốt nối được vẽ ngay.
+
+13
+00:01:01,999 --> 00:01:04,728
+Nhánh dốc quá thì bấm Vuốt đủ dài theo dốc.
+
+14
+00:01:07,599 --> 00:01:10,184
+Bấm Vẽ bảng để lấy khối lượng của từng nhánh.
+
+15
+00:01:12,999 --> 00:01:15,276
+Bài tiếp theo: kiểm tra vệt xe.
+
+16
+00:01:19,867 --> 00:01:22,444
+Xe tải có rẽ lọt qua nút này không?
+
+17
+00:01:23,466 --> 00:01:25,436
+Vào thẻ Vệt xe, chọn loại xe.
+
+18
+00:01:27,667 --> 00:01:30,499
+Nhập bán kính bo góc cho đường xe chạy.
+
+19
+00:01:31,467 --> 00:01:35,462
+Bấm Vẽ vệt xe, rồi bấm từng điểm theo hướng xe chạy.
+
+20
+00:01:37,467 --> 00:01:41,319
+Nét đỏ là mép vệt quét, vòng đỏ là chỗ xe lấn bó vỉa.
+
+21
+00:01:42,467 --> 00:01:44,829
+Xem khoảng hở nhỏ nhất ngay trên bảng.
+
+22
+00:01:47,267 --> 00:01:50,130
+Hết loạt Nút giao. Bài tiếp theo: thoát nước.

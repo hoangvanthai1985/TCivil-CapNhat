@@ -1,0 +1,111 @@
+1
+00:00:02,900 --> 00:00:06,000
+Có mô hình địa hình rồi, vẽ đồng mức chỉ một nút.
+
+2
+00:00:06,699 --> 00:00:10,711
+Nhập bước đường con, và mấy đường con thì có một đường cái.
+
+3
+00:00:12,099 --> 00:00:14,433
+Chọn mức làm trơn cho đường mềm hơn.
+
+4
+00:00:15,900 --> 00:00:18,992
+Bật ghi cao độ trên đường cái, chọn cỡ chữ.
+
+5
+00:00:19,900 --> 00:00:22,651
+Bấm Vẽ đồng mức, đường và cao độ hiện ngay.
+
+6
+00:00:24,900 --> 00:00:27,959
+Đổi thông số rồi vẽ lại, đường cũ tự thay.
+
+7
+00:00:30,900 --> 00:00:32,972
+Bài tiếp theo: khai báo địa chất.
+
+8
+00:00:37,800 --> 00:00:41,366
+Khai báo địa chất để vẽ các lớp đất lên trắc dọc.
+
+9
+00:00:41,816 --> 00:00:45,056
+Vào thẻ Địa chất, bấm Khai báo, vẽ địa chất.
+
+10
+00:00:46,616 --> 00:00:49,085
+Mỗi lỗ khoan một dòng, dán được từ Excel.
+
+11
+00:00:50,616 --> 00:00:53,235
+Ghi lý trình và bề dày từng lớp đất.
+
+12
+00:00:54,216 --> 00:00:57,650
+Bấm Áp dụng và vẽ, các lớp đất hiện trên trắc dọc.
+
+13
+00:00:59,616 --> 00:01:02,564
+Bấm đúp vào lỗ khoan để tới vị trí trên bình đồ.
+
+14
+00:01:04,616 --> 00:01:06,751
+Bài tiếp theo: bình sai đường chuyền.
+
+15
+00:01:11,500 --> 00:01:14,121
+Bình sai lưới đo ngay trong AutoCAD.
+
+16
+00:01:14,899 --> 00:01:16,728
+Chọn loại lưới và cấp hạng.
+
+17
+00:01:18,500 --> 00:01:22,731
+Dán số liệu từ Excel. Chưa rõ cách ghi thì bấm Số liệu mẫu.
+
+18
+00:01:24,500 --> 00:01:27,640
+Bấm Bình sai, xem sai số khép đã đạt chưa.
+
+19
+00:01:29,500 --> 00:01:32,214
+Kéo xuống để xem tọa độ sau bình sai.
+
+20
+00:01:33,300 --> 00:01:36,128
+Bấm Vẽ sơ đồ lưới, các điểm nằm đúng tọa độ.
+
+21
+00:01:38,500 --> 00:01:40,787
+Lưới thủy chuẩn làm tương tự.
+
+22
+00:01:43,700 --> 00:01:45,824
+Bài tiếp theo: so sánh hoàn công.
+
+23
+00:01:50,600 --> 00:01:53,478
+Đo xong hiện trường, so ngay với thiết kế.
+
+24
+00:01:54,199 --> 00:01:57,895
+Dán điểm đo: tên, lý trình, cách tim và cao độ.
+
+25
+00:01:58,999 --> 00:02:02,981
+Bấm So sánh. Dòng có dấu chấm than là vượt cho phép.
+
+26
+00:02:04,599 --> 00:02:07,972
+Bấm Ghi lên bình đồ, lập bảng, rồi chọn chỗ đặt bảng.
+
+27
+00:02:11,600 --> 00:02:16,085
+Bấm đúp một điểm để tới nơi: xanh là đạt, đỏ là không đạt.
+
+28
+00:02:17,200 --> 00:02:20,309
+Hết loạt Khảo sát. Bài tiếp theo: tạo tuyến đường.
