@@ -66,10 +66,10 @@ const LOAT_VIDEO = [
     { so: "8.2", ten: "Vuốt nối đường nhánh", dai: 33, giay: 40, yt: "Y6QLjA2ZLbA" },
     { so: "8.3", ten: "Kiểm tra vệt xe", dai: 32, giay: 76, yt: "Y6QLjA2ZLbA" } ] },
   { ten: "Thoát nước", bai: [
-    { so: "9.1", ten: "Tạo mạng thoát nước", dai: 34, giay: 0 },
-    { so: "9.2", ten: "Tính thủy lực", dai: 34, giay: 36 },
-    { so: "9.3", ten: "Cao độ, trắc dọc cống", dai: 36, giay: 73 },
-    { so: "9.4", ten: "Cống ngang, rãnh dọc", dai: 40, giay: 112 } ] },
+    { so: "9.1", ten: "Tạo mạng thoát nước", dai: 34, giay: 0, yt: "1_Z1F_8_zdQ" },
+    { so: "9.2", ten: "Tính thủy lực", dai: 34, giay: 36, yt: "1_Z1F_8_zdQ" },
+    { so: "9.3", ten: "Cao độ, trắc dọc cống", dai: 36, giay: 73, yt: "1_Z1F_8_zdQ" },
+    { so: "9.4", ten: "Cống ngang, rãnh dọc", dai: 40, giay: 112, yt: "1_Z1F_8_zdQ" } ] },
   { ten: "An toàn giao thông", bai: [
     { so: "10.1", ten: "Vẽ vạch sơn", dai: 37, giay: 0, yt: "kLKcSI6kwdQ" },
     { so: "10.2", ten: "Biển báo và phòng hộ", dai: 45, giay: 40, yt: "kLKcSI6kwdQ" } ] },
