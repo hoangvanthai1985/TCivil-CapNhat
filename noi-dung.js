@@ -3,20 +3,16 @@
 
 const PHAT_HANH = {            // Dùng khi không đọc được tệp phát hành
   url: "https://raw.githubusercontent.com/hoangvanthai1985/TCivil-CapNhat/main/phat-hanh.json",
-  phienBan: "0.122.3",
-  ngay: "26/12/2026",
-  taiVe: "https://raw.githubusercontent.com/hoangvanthai1985/TCivil-CapNhat/ban-0.122.3/TCivil-CaiDat-0.122.3.exe",
-  sha256: "fb8e1226b1cebcceb8c603c548f85e59b01d75a40e8f8b77ddc4862fd8d2805e",
-  dungLuong: 16226895,
+  phienBan: "0.136.0",
+  ngay: "02/01/2027",
+  taiVe: "https://raw.githubusercontent.com/hoangvanthai1985/TCivil-CapNhat/ban-0.136.0/TCivil-CaiDat-0.136.0.exe",
+  sha256: "3e61957f9405c4f6064b6b368cd1cb5842664c318ea00120031863f9e3c705a9",
+  dungLuong: 16670819,
   noiDungMoi: [
-    "Khối lượng: nền đắp cao trên đường cũ dùng khuôn áo đường mới, không còn tính cả chiều cao đắp là bù vênh. Công trình có đường cũ nằm dưới nền đắp cao cần bấm tính lại diện tích.",
-    "Trắc ngang: vẽ lại vẫn giữ đường lún; giảm bề rộng mỗi bên thì mép đường tự nhiên được nội suy đúng.",
-    "Trắc dọc: đổi phương án đường đỏ vẫn giữ cao độ thiết kế ở cọc cuối; nhập LandXML vẽ được trắc dọc theo đường tự nhiên trong tệp.",
-    "Thoát nước: thêm dốc nước, bậc nước trên mái taluy, có tính thuỷ lực và bảng khối lượng.",
-    "San nền: bấm 2 điểm trên bình đồ để lấy góc nghiêng ô lưới.",
-    "Tuyến, cọc: tên các cọc sát nhau tự lùi ra để không chồng chữ.",
-    "Câu hỏi của lệnh chọn sẵn ngay trên bảng bên trái, ít phải gõ ở dòng lệnh.",
-    "Mỗi phần có nút Video hướng dẫn; mục Giới thiệu có trang web và nhóm Zalo hỗ trợ."
+    "Chạy không cần hộp thoại: mỗi lệnh có bản -TC_..., ví dụ -TC_CAMCOC, nhận thông số từ dòng lệnh hoặc tệp JSON; gõ ? để xem cách ghi. Dùng được trong LISP bằng (tc-chay ...).",
+    "Chạy trọn một dự án từ một tệp: -TC_CHAY trong AutoCAD, hoặc TCivil.exe chay từ cửa sổ lệnh. Đổi phương án thì sửa thông số rồi chạy lại, kết quả từng bước ghi ra tệp cạnh đó.",
+    "Trợ lý AI dựng tuyến lấy đúng mặt cắt ngang đã yêu cầu khi tính diện tích, khối lượng.",
+    "Trợ lý AI lập lại bảng khối lượng san nền thì thay bảng cũ, không để hai bảng.",
   ]
 };
 
